@@ -1,0 +1,261 @@
+{
+ "format": "spa_graph/1",
+ "environments": [
+  {
+   "id": "ground",
+   "states": [
+    {
+     "id": "pixy_idle",
+     "priority": 200,
+     "when": "x.pixy.pose == 1",
+     "transition": 0.3,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "idle",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_walk",
+     "priority": 200,
+     "when": "x.pixy.pose == 2",
+     "transition": 0.25,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "walking",
+      "time": {
+       "phase": "x.pixy.phase"
+      }
+     }
+    },
+    {
+     "id": "pixy_run",
+     "priority": 200,
+     "when": "x.pixy.pose == 3",
+     "transition": 0.3,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "running",
+      "time": {
+       "phase": "x.pixy.phase"
+      }
+     }
+    },
+    {
+     "id": "pixy_windup",
+     "priority": 200,
+     "when": "x.pixy.pose == 4",
+     "transition": 0.18,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_windup",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_punch",
+     "priority": 200,
+     "when": "x.pixy.pose == 5",
+     "transition": 0.08,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_punch",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_lpunch",
+     "priority": 200,
+     "when": "x.pixy.pose == 6",
+     "transition": 0.1,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_lpunch",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_lowpunch",
+     "priority": 200,
+     "when": "x.pixy.pose == 7",
+     "transition": 0.1,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_lowpunch",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_slide",
+     "priority": 200,
+     "when": "x.pixy.pose == 8",
+     "transition": 0.15,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_slide",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_kick",
+     "priority": 200,
+     "when": "x.pixy.pose == 9",
+     "transition": 0.1,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_kick",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_flykick",
+     "priority": 200,
+     "when": "x.pixy.pose == 10",
+     "transition": 0.12,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_flykick",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_block",
+     "priority": 200,
+     "when": "x.pixy.pose == 11",
+     "transition": 0.1,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_block",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_catch",
+     "priority": 200,
+     "when": "x.pixy.pose == 12",
+     "transition": 0.12,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_catch",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_tuck",
+     "priority": 200,
+     "when": "x.pixy.pose == 13",
+     "transition": 0.15,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_tuck",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_axe",
+     "priority": 200,
+     "when": "x.pixy.pose == 14",
+     "transition": 0.1,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_axe",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_air",
+     "priority": 200,
+     "when": "x.pixy.pose == 15",
+     "transition": 0.15,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_air",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_held",
+     "priority": 200,
+     "when": "x.pixy.pose == 16",
+     "transition": 0.15,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_held",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_down",
+     "priority": 200,
+     "when": "x.pixy.pose == 17",
+     "transition": 0.12,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_down",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_dive",
+     "priority": 200,
+     "when": "x.pixy.pose == 18",
+     "transition": 0.15,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_dive",
+      "time": "free"
+     }
+    },
+    {
+     "id": "pixy_victory",
+     "priority": 200,
+     "when": "x.pixy.pose == 19",
+     "transition": 0.35,
+     "backends": [
+      "bent"
+     ],
+     "motion": {
+      "clip": "pixy_victory",
+      "time": "free"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "punch_impact": {
+  "sounds": [
+   "pixydualclash:punch_impact"
+  ]
+ },
+ "heavy_punch": {
+  "sounds": [
+   "pixydualclash:heavy_punch"
+  ]
+ },
+ "kick_impact": {
+  "sounds": [
+   "pixydualclash:kick_impact"
+  ]
+ },
+ "sonic_wave": {
+  "sounds": [
+   "pixydualclash:sonic_wave"
+  ]
+ },
+ "air_whoosh": {
+  "sounds": [
+   "pixydualclash:air_whoosh"
+  ]
+ },
+ "leg_catch": {
+  "sounds": [
+   "pixydualclash:leg_catch"
+  ]
+ },
+ "spinning_throw": {
+  "sounds": [
+   "pixydualclash:spinning_throw"
+  ]
+ },
+ "ground_impact": {
+  "sounds": [
+   "pixydualclash:ground_impact"
+  ]
+ },
+ "dirt_break": {
+  "sounds": [
+   "pixydualclash:dirt_break"
+  ]
+ },
+ "stone_break": {
+  "sounds": [
+   "pixydualclash:stone_break"
+  ]
+ },
+ "final_impact": {
+  "sounds": [
+   "pixydualclash:final_impact"
+  ]
+ },
+ "body_thud": {
+  "sounds": [
+   "pixydualclash:body_thud"
+  ]
+ },
+ "rumble": {
+  "sounds": [
+   "pixydualclash:rumble"
+  ]
+ },
+ "anticipation": {
+  "sounds": [
+   "pixydualclash:anticipation"
+  ]
+ },
+ "tail": {
+  "sounds": [
+   "pixydualclash:tail"
+  ]
+ }
+}
